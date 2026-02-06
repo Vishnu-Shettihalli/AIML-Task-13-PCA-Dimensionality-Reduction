@@ -1,0 +1,18 @@
+AI & ML Internship – Task 13
+Learning Report: PCA – Dimensionality Reduction
+
+In this task, I worked on understanding and implementing Principal Component Analysis (PCA) for dimensionality reduction using the Scikit-learn digits dataset. The main objective of this task was not only to apply PCA but to understand why dimensionality reduction is required, how variance is preserved, and how reducing features affects machine learning model performance.
+
+I started by loading the digits dataset, which consists of 8×8 grayscale images of handwritten digits. Each image was flattened into a 64-dimensional feature vector. Visualizing a few sample images helped me better understand how pixel-level data is represented numerically and why such data can become high-dimensional and computationally expensive.
+
+Before applying PCA, I learned the importance of feature scaling. Since PCA is based on variance, applying StandardScaler was necessary to ensure that all pixel features contributed equally. Without scaling, features with higher numeric ranges could dominate the principal components, leading to incorrect results. This step helped me understand how preprocessing directly impacts the effectiveness of machine learning algorithms.
+
+I then applied PCA with different numbers of components such as 2, 10, 30, and 50. For each configuration, I analyzed the explained variance ratio to understand how much information was retained after dimensionality reduction. Plotting both the explained variance and cumulative explained variance gave me a clear visual understanding of the variance–component trade-off.
+
+Based on the cumulative variance plot, I selected 30 principal components as the optimal choice since they retained approximately 90% of the original variance while reducing the feature space by more than half. This step taught me that PCA is not about blindly reducing dimensions but making informed decisions using data-driven evidence.
+
+To evaluate the practical impact of PCA, I trained a Logistic Regression model on both the original dataset and the PCA-reduced dataset. I observed that the model trained on the reduced dataset achieved accuracy comparable to the original model, with only a minimal drop in performance. This demonstrated that PCA can significantly reduce dimensionality while maintaining predictive performance.
+
+Finally, I visualized the dataset using PCA with 2 components to project the data into 2D space. Although PCA is an unsupervised technique, the scatter plot showed that several digit classes formed natural clusters. This helped me understand how PCA captures global structure in data even without using labels.
+
+Overall, this task helped me build a strong conceptual and practical understanding of PCA, explained variance, and dimensionality reduction. I learned how to justify design decisions, build clean ML pipelines, and evaluate the impact of feature reduction on model performance. This task improved my confidence in applying unsupervised learning techniques in real-world machine learning workflows.

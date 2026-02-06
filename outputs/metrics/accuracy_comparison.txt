@@ -1,0 +1,2 @@
+Accuracy on original dataset: 0.9722
+Accuracy on PCA-reduced dataset: 0.9528
